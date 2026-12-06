@@ -54,3 +54,29 @@ document.addEventListener("DOMContentLoaded", () => {
         observer.observe(element);
     });
 });
+
+const heroImageTrigger = document.querySelector(".hero-content h1 span[data-hover-image]");
+const heroImage = document.querySelector(".hero-image-frame img");
+const heroImageFrame = document.querySelector(".hero-image-frame");
+
+if (heroImageTrigger && heroImage && heroImageFrame) {
+    const defaultImage = heroImage.getAttribute("src");
+    const defaultAlt = heroImage.getAttribute("alt");
+    const hoverImage = heroImageTrigger.dataset.hoverImage;
+    const hoverAlt = heroImageTrigger.dataset.hoverAlt;
+
+    const showHoverImage = () => {
+        heroImage.src = hoverImage;
+        heroImage.alt = hoverAlt;
+        heroImageFrame.classList.add("is-hovered");
+    };
+
+    const showDefaultImage = () => {
+        heroImage.src = defaultImage;
+        heroImage.alt = defaultAlt;
+        heroImageFrame.classList.remove("is-hovered");
+    };
+
+    heroImageTrigger.addEventListener("pointerenter", showHoverImage);
+    heroImageTrigger.addEventListener("pointerleave", showDefaultImage);
+}

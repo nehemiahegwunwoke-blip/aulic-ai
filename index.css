@@ -180,6 +180,21 @@ nav ul li a:hover::after{
     display: block;
     object-fit: cover;
     object-position: 54% center;
+    transition: transform 0.35s ease;
+}
+
+.hero-image-frame.is-hovered img{
+    transform: scale(1.05);
+}
+
+.hero-content h1 span[data-hover-image]{
+    cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce){
+    .hero-image-frame img{
+        transition: none;
+    }
 }
 
 .hero-stat{
