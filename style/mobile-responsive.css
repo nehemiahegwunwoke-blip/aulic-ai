@@ -124,7 +124,8 @@
         min-width: 0;
         max-width: none;
         min-height: 420px;
-        align-self: center;
+        margin: center;
+        transform: translateY(-12px);
     }
 
     .hero-image-frame {
