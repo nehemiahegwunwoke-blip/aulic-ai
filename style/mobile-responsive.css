@@ -98,6 +98,44 @@
 }
 
 @media (max-width: 768px) {
+    .hero-section {
+        min-height: auto;
+        padding: 56px 6% 64px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 36px;
+    }
+
+    .hero-content {
+        max-width: 620px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(2.5rem, 11vw, 4.2rem);
+    }
+
+    .hero-description {
+        max-width: 560px;
+        font-size: 1.05rem;
+    }
+
+    .hero-visual {
+        width: min(82%, 380px);
+        min-width: 0;
+        max-width: none;
+        min-height: 420px;
+        align-self: center;
+    }
+
+    .hero-image-frame {
+        width: 78%;
+    }
+
+    .hero-stat {
+        right: -10px;
+        bottom: 30px;
+    }
+
     header {
         position: relative;
         z-index: 2;

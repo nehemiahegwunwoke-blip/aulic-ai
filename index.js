@@ -20,3 +20,37 @@ if (menuToggle && primaryNavigation) {
         }
     });
 }
+
+document.addEventListener("DOMContentLoaded", () => {
+    const elements = document.querySelectorAll(
+        ".hero-content > *, .about-content, .about-card, footer > *"
+    );
+    const prefersReducedMotion = typeof window.matchMedia === "function" &&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    // Keep content visible when animation is unsupported or not wanted.
+    if (
+        !elements.length ||
+        !("IntersectionObserver" in window) ||
+        prefersReducedMotion
+    ) {
+        return;
+    }
+
+    const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.1,
+        rootMargin: "0px 0px -40px 0px"
+    });
+
+    elements.forEach((element) => {
+        element.classList.add("reveal");
+        observer.observe(element);
+    });
+});

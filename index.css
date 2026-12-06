@@ -16,7 +16,8 @@ body{
     --primary-coor: rgb(64, 157, 64);
     --secondary-color: #fff;
     --nursery-color: #000;
-    --vide: rgb(158, 13, 13);
+    --vide: rgba(237, 242, 243, 0.594);
+    --denis:rgb(184, 145, 145);
 }
 
 nav{
@@ -136,7 +137,91 @@ nav ul li a:hover::after{
 }
 
 .hero-content{
+    flex: 1 1 580px;
     max-width: 620px;
+}
+
+.hero-visual{
+    position: relative;
+    flex: 0 1 420px;
+    min-width: 300px;
+    max-width: 420px;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-visual::before{
+    content: "";
+    position: absolute;
+    width: 88%;
+    height: 88%;
+    border: 1px solid rgba(66, 144, 76, 0.22);
+    border-radius: 48% 48% 32% 32%;
+    transform: rotate(7deg);
+}
+
+.hero-image-frame{
+    position: relative;
+    z-index: 1;
+    width: min(82%, 330px);
+    aspect-ratio: 415 / 740;
+    overflow: hidden;
+    border: 8px solid rgba(255, 255, 255, 0.78);
+    border-radius: 170px 170px 24px 24px;
+    background: #dce9df;
+    box-shadow: 0 28px 60px rgba(26, 67, 38, 0.18);
+}
+
+.hero-image-frame img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: 54% center;
+}
+
+.hero-stat{
+    position: absolute;
+    z-index: 2;
+    right: -5px;
+    bottom: 48px;
+    min-width: 190px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 16px;
+    border: 1px solid rgba(23, 60, 36, 0.08);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 14px 30px rgba(23, 60, 36, 0.14);
+    backdrop-filter: blur(8px);
+}
+
+.hero-stat-dot{
+    width: 9px;
+    height: 9px;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    background: #53a85d;
+    box-shadow: 0 0 0 5px rgba(83, 168, 93, 0.13);
+}
+
+.hero-stat div{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.hero-stat strong{
+    color: #173c24;
+    font-size: 0.85rem;
+}
+
+.hero-stat small{
+    color: #718078;
+    font-size: 0.72rem;
 }
 
 .hero-eyebrow{
@@ -686,5 +771,25 @@ footer{
     color: #647168;
     font-size: 0.95rem;
     line-height: 1.65;
+}
+
+.reveal{
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease, box-shadow 0.2s ease;
+}
+
+.reveal.is-visible{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce){
+    .reveal,
+    .reveal.is-visible{
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
 }
 
