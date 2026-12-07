@@ -896,16 +896,26 @@ footer{
 }
 
 .service-grid{
+    position: relative;
     display: flex;
-    align-items: center;
-    gap: 22px;
-    min-height: 210px;
-    padding: 28px;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 310px;
+    overflow: hidden;
+    padding: 0;
     border: 1px solid #e2e8fa;
     border-radius: 12px;
     background: #fff;
     box-shadow: 0 10px 28px rgba(20, 41, 97, 0.06);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-image{
+    width: 100%;
+    height: 170px;
+    display: block;
+    object-fit: cover;
+    background: #f4f6ff;
 }
 
 .service-grid:hover{
@@ -914,7 +924,7 @@ footer{
 }
 
 .number{
-    flex: 0 0 64px;
+    margin: 14px 0 0 22px;
 }
 
 .number > span{
@@ -934,6 +944,8 @@ footer{
 
 .service-text{
     min-width: 0;
+    flex: 1;
+    padding: 8px 22px 22px;
 }
 
 .service-text h3{
