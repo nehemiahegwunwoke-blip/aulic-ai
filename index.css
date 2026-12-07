@@ -8,15 +8,16 @@ body{
     width: 100%;
     min-height: 100vh;
     font-family: Arial, Helvetica, sans-serif;
-    color: #17241d;
+    color: #111a35;
 }
 
 :root{
     --accent: rgba(255, 255, 255, 0.815);
-    --primary-coor: rgb(64, 157, 64);
+    --primary-coor: #081735;
     --secondary-color: #fff;
-    --nursery-color: #000;
-    --vide: rgba(237, 242, 243, 0.594);
+    --nursery-color: #07142f;
+    --secondary-coor: #07142f;
+    --vide: rgba(15, 206, 255, 0.9);
     --denis:rgb(184, 145, 145);
 }
 
@@ -30,6 +31,10 @@ nav{
     padding: 0 8%;
 }
 
+nav h2{
+    color: green;
+}
+
 nav > ul{
     display: flex;
     align-items: center;
@@ -41,7 +46,7 @@ nav ul li a{
     font-size: 1.5rem;
     font-weight: 600;
     text-decoration: none;
-     color: var(--nursery-color);
+     color: #fff;
     position: relative;
 }
 nav h2{
@@ -53,54 +58,28 @@ nav h2{
     display: inline-flex;
     align-items: center;
     gap: 11px;
-    color: inherit;
+    color: #fff;
     text-decoration: none;
 }
 
-.logo-symbol{
-    width: 43px;
-    height: 43px;
-    display: grid;
-    place-items: center;
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    border-radius: 13px;
-    background: #173c24;
-    box-shadow: 0 5px 14px rgba(18, 60, 30, 0.2);
+.nav-logo-name{
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+}
+
+.nav-logo-image{
+    width: 50px;
+    height: 50px;
+    display: block;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 12px;
+    box-shadow: 0 5px 14px rgba(13, 37, 91, 0.25);
     transition: transform 0.2s ease;
 }
 
-.nav-logo a:hover .logo-symbol{
+.nav-logo a:hover .nav-logo-image{
     transform: rotate(-6deg);
-}
-
-.logo-symbol svg{
-    width: 27px;
-    height: 27px;
-    fill: none;
-    stroke: #c9f0cf;
-    stroke-width: 2.4;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-}
-
-.logo-name{
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    color: #12351e;
-    font-size: 1.65rem;
-    font-weight: 750;
-    letter-spacing: -0.07em;
-}
-
-.logo-name > span{
-    padding: 5px 7px;
-    border-radius: 5px;
-    background: rgba(255, 255, 255, 0.86);
-    color: #28643a;
-    font-size: 0.65rem;
-    font-weight: 800;
-    letter-spacing: 0.12em;
 }
 
 nav ul a:hover{
@@ -128,8 +107,8 @@ nav ul li a:hover::after{
     padding: 80px 10%;
     display: flex;
     background:
-        radial-gradient(ellipse at 78% 48%, rgba(114, 191, 123, 0.19), transparent 34%),
-        linear-gradient(135deg, #f7fbf6 0%, #edf6ed 100%);
+        radial-gradient(ellipse at 78% 48%, rgba(49, 104, 255, 0.14), transparent 34%),
+        linear-gradient(135deg, #f7f8ff 0%, #edf1ff 100%);
     justify-content: space-between;
     align-items: center;
     gap: 48px;
@@ -157,7 +136,7 @@ nav ul li a:hover::after{
     position: absolute;
     width: 88%;
     height: 88%;
-    border: 1px solid rgba(66, 144, 76, 0.22);
+    border: 1px solid rgba(31, 83, 255, 0.25);
     border-radius: 48% 48% 32% 32%;
     transform: rotate(7deg);
 }
@@ -170,8 +149,8 @@ nav ul li a:hover::after{
     overflow: hidden;
     border: 8px solid rgba(255, 255, 255, 0.78);
     border-radius: 170px 170px 24px 24px;
-    background: #dce9df;
-    box-shadow: 0 28px 60px rgba(26, 67, 38, 0.18);
+    background: #dce5ff;
+    box-shadow: 0 28px 60px rgba(23, 45, 114, 0.18);
 }
 
 .hero-image-frame img{
@@ -207,10 +186,10 @@ nav ul li a:hover::after{
     align-items: center;
     gap: 10px;
     padding: 14px 16px;
-    border: 1px solid rgba(23, 60, 36, 0.08);
+    border: 1px solid rgba(13, 37, 91, 0.08);
     border-radius: 10px;
     background: rgba(255, 255, 255, 0.94);
-    box-shadow: 0 14px 30px rgba(23, 60, 36, 0.14);
+    box-shadow: 0 14px 30px rgba(13, 37, 91, 0.14);
     backdrop-filter: blur(8px);
 }
 
@@ -219,8 +198,8 @@ nav ul li a:hover::after{
     height: 9px;
     flex: 0 0 auto;
     border-radius: 50%;
-    background: #53a85d;
-    box-shadow: 0 0 0 5px rgba(83, 168, 93, 0.13);
+    background: #8c36ff;
+    box-shadow: 0 0 0 5px rgba(140, 54, 255, 0.13);
 }
 
 .hero-stat div{
@@ -230,18 +209,18 @@ nav ul li a:hover::after{
 }
 
 .hero-stat strong{
-    color: #173c24;
+    color: #07142f;
     font-size: 0.85rem;
 }
 
 .hero-stat small{
-    color: #718078;
+    color: #67728d;
     font-size: 0.72rem;
 }
 
 .hero-eyebrow{
     margin-bottom: 20px;
-    color: #41824a;
+    color: #155bff;
     font-size: 0.8rem;
     font-weight: 700;
     letter-spacing: 0.18em;
@@ -254,13 +233,13 @@ nav ul li a:hover::after{
 }
 
 .hero-content h1 span{
-    color: #42904c;
+    color: #155bff;
 }
 
 .hero-description{
     max-width: 500px;
     margin-top: 24px;
-    color: #58665b;
+    color: #5a6680;
     font-size: 1.15rem;
     line-height: 1.7;
 }
@@ -293,15 +272,15 @@ nav ul li a:hover::after{
 
 .hero-button-primary{
     color: #fff;
-    background-color: #347d3e;
+    background-color: #155bff;
 }
 
 .hero-button-primary:hover{
-    background-color: #286833;
+    background-color: #1042c5;
 }
 
 .hero-button-secondary{
-    color: #263d2b;
+    color: #23345f;
 }
 
 .hero-button-secondary span{
@@ -316,19 +295,19 @@ nav ul li a:hover::after{
 
 .about-section{
     padding: 100px 8%;
-    background: #f4f7f1;
+    background: #f4f6ff;
 }
 
 .about-eyebrow{
     margin-bottom: 16px;
-    color: #41824a;
+    color: #155bff;
     font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.16em;
 }
 
 .about-content h2{
-    color: #1d3024;
+    color: #111a35;
     font-size: clamp(2.2rem, 4vw, 3.5rem);
     font-weight: 700;
     line-height: 1.15;
@@ -336,12 +315,12 @@ nav ul li a:hover::after{
 }
 
 .about-content h2 span{
-    color: #4a8d62;
+    color: #732dff;
 }
 
 .about-intro{
     margin-top: 20px;
-    color: #58665b;
+    color: #5a6680;
     font-size: 1.05rem;
     line-height: 1.8;
 }
@@ -356,16 +335,16 @@ nav ul li a:hover::after{
 
 .about-card{
     overflow: hidden;
-    border: 1px solid #e4e9e1;
+    border: 1px solid #e2e8fa;
     border-radius: 12px;
     background: #fff;
-    box-shadow: 0 12px 30px rgba(27, 55, 33, 0.06);
+    box-shadow: 0 12px 30px rgba(20, 41, 97, 0.06);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .about-card:hover{
     transform: translateY(-4px);
-    box-shadow: 0 18px 36px rgba(27, 55, 33, 0.11);
+    box-shadow: 0 18px 36px rgba(20, 41, 97, 0.11);
 }
 
 .about-card img{
@@ -382,7 +361,7 @@ nav ul li a:hover::after{
 }
 
 .about-number{
-    color: #4a8d62;
+    color: #732dff;
     font-size: 0.75rem;
     font-weight: 700;
     letter-spacing: 0.12em;
@@ -390,13 +369,13 @@ nav ul li a:hover::after{
 
 .about-text h3{
     margin-top: 9px;
-    color: #1d3024;
+    color: #111a35;
     font-size: 1.35rem;
 }
 
 .about-text p{
     margin-top: 10px;
-    color: #647168;
+    color: #636f8c;
     font-size: 0.95rem;
     line-height: 1.7;
 }
@@ -408,7 +387,7 @@ nav ul li a:hover::after{
 
 .about-card-link:hover,
 .about-card-link:focus-visible{
-    color: #4a8d62;
+    color: #732dff;
 }
 
 .team-section{
@@ -457,9 +436,9 @@ nav ul li a:hover::after{
     height: 390px;
     margin: 0 auto 20px;
     overflow: hidden;
-    border: 1px solid rgba(201, 240, 207, 0.22);
+    border: 1px solid rgba(144, 178, 255, 0.22);
     border-radius: 14px;
-    background: #102a1b;
+    background: #0b1d49;
 }
 
 .team-feature img{
@@ -475,7 +454,7 @@ nav ul li a:hover::after{
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(100deg, rgba(12, 42, 25, 0.78) 0%, rgba(12, 42, 25, 0.12) 58%, transparent 100%);
+    background: linear-gradient(100deg, rgba(8, 21, 56, 0.78) 0%, rgba(8, 21, 56, 0.12) 58%, transparent 100%);
     pointer-events: none;
 }
 
@@ -502,7 +481,7 @@ nav ul li a:hover::after{
 .team-card{
     min-height: 260px;
     padding: 30px;
-    border: 1px solid rgba(201, 240, 207, 0.2);
+    border: 1px solid rgba(144, 178, 255, 0.2);
     border-radius: 14px;
     background: var(--primary-coor);
     transition: transform 0.2s ease, background-color 0.2s ease;
@@ -521,7 +500,7 @@ nav ul li a:hover::after{
 }
 
 .team-number{
-    color: #a9ddb1;
+    color: #aebeff;
     font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.12em;
@@ -531,7 +510,7 @@ nav ul li a:hover::after{
     width: 48px;
     height: 48px;
     fill: none;
-    stroke: #c9f0cf;
+    stroke: #c8d6ff;
     stroke-width: 1.7;
     stroke-linecap: round;
     stroke-linejoin: round;
@@ -545,7 +524,7 @@ nav ul li a:hover::after{
 
 .team-card p{
     margin-top: 12px;
-    color: #bed0c2;
+    color: #c5d0ed;
     font-size: 0.95rem;
     line-height: 1.7;
 }
@@ -558,7 +537,7 @@ nav ul li a:hover::after{
     align-items: center;
     justify-content: space-between;
     gap: 20px;
-    border: 1px solid rgba(201, 240, 207, 0.2);
+    border: 1px solid rgba(144, 178, 255, 0.2);
     border-radius: 12px;
     background: var(--primary-coor);
 }
@@ -573,7 +552,7 @@ nav ul li a:hover::after{
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    color: #c9f0cf;
+    color: #c8d6ff;
     font-weight: 700;
     text-decoration: none;
 }
@@ -589,13 +568,13 @@ nav ul li a:hover::after{
 }
 
 .team-cta a:focus-visible{
-    outline: 2px solid #c9f0cf;
+    outline: 2px solid #c8d6ff;
     outline-offset: 4px;
 }
 
 .why-section{
     padding: 100px 8%;
-    background: #173c24;
+    background: #07142f;
 }
 
 .font{
@@ -606,7 +585,7 @@ nav ul li a:hover::after{
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    color: #0bd92d;
+    color: #bd29e8;
     font-weight: 700;
     text-decoration: none;
 }
@@ -631,7 +610,7 @@ nav ul li a:hover::after{
 
 .why-eyebrow{
     margin-bottom: 14px;
-    color: #a9ddb1;
+    color: #aebeff;
     font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.16em;
@@ -645,7 +624,7 @@ nav ul li a:hover::after{
 }
 
 .why-heading h2 span{
-    color: #a9ddb1;
+    color: #aebeff;
 }
 
 .why-grid{
@@ -678,9 +657,9 @@ nav ul li a:hover::after{
     height: 52px;
     display: grid;
     place-items: center;
-    border: 1px solid rgba(169, 221, 177, 0.55);
+    border: 1px solid rgba(174, 190, 255, 0.55);
     border-radius: 50%;
-    color: #c9f0cf;
+    color: #c8d6ff;
     font-size: 0.75rem;
     font-weight: 800;
     letter-spacing: 0.08em;
@@ -694,7 +673,7 @@ nav ul li a:hover::after{
 
 .why-card p{
     margin-top: 10px;
-    color: #bed0c2;
+    color: #c5d0ed;
     font-size: 0.95rem;
     line-height: 1.65;
 }
@@ -707,7 +686,7 @@ nav ul li a:hover::after{
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    color: #286833;
+    color: #1042c5;
     font-weight: 700;
     text-decoration: none;
 }
@@ -728,8 +707,8 @@ nav ul li a:hover::after{
     min-height: calc(100vh - 69px);
     padding: 80px 8% 100px;
     background:
-        radial-gradient(circle at 88% 18%, rgba(114, 191, 123, 0.18), transparent 28%),
-        #f4f7f1;
+        radial-gradient(circle at 88% 18%, rgba(49, 104, 255, 0.14), transparent 28%),
+        #f4f6ff;
 }
 
 .business-heading{
@@ -740,27 +719,27 @@ nav ul li a:hover::after{
 
 .business-eyebrow{
     margin-bottom: 16px;
-    color: #41824a;
+    color: #155bff;
     font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.16em;
 }
 
 .business-heading h1{
-    color: #1d3024;
+    color: #111a35;
     font-size: clamp(2.5rem, 5vw, 4.5rem);
     line-height: 1.08;
     letter-spacing: -0.05em;
 }
 
 .business-heading h1 span{
-    color: #4a8d62;
+    color: #732dff;
 }
 
 .business-heading > p:last-child{
     max-width: 620px;
     margin: 22px auto 0;
-    color: #58665b;
+    color: #5a6680;
     font-size: 1.1rem;
     line-height: 1.8;
 }
@@ -776,10 +755,10 @@ nav ul li a:hover::after{
 .business-card{
     min-height: 280px;
     padding: 38px;
-    border: 1px solid #dfe7dc;
+    border: 1px solid #e0e7f8;
     border-radius: 12px;
     background: #fff;
-    box-shadow: 0 12px 30px rgba(27, 55, 33, 0.06);
+    box-shadow: 0 12px 30px rgba(20, 41, 97, 0.06);
 }
 
 .business-number{
@@ -788,21 +767,21 @@ nav ul li a:hover::after{
     height: 48px;
     place-items: center;
     border-radius: 50%;
-    background: #173c24;
-    color: #c9f0cf;
+    background: #07142f;
+    color: #c8d6ff;
     font-size: 0.75rem;
     font-weight: 800;
 }
 
 .business-card h2{
     margin-top: 24px;
-    color: #1d3024;
+    color: #111a35;
     font-size: 1.5rem;
 }
 
 .business-card p{
     margin-top: 12px;
-    color: #647168;
+    color: #636f8c;
     font-size: 1rem;
     line-height: 1.75;
 }
@@ -867,7 +846,7 @@ footer{
 .social-link a:hover,
 .footer-nav a:focus-visible,
 .social-link a:focus-visible{
-    color: #a9ddb1;
+    color: #aebeff;
 }
 
 .footer-copy{
@@ -875,7 +854,7 @@ footer{
     width: 100%;
     padding-top: 24px;
     border-top: 1px solid rgba(255, 255, 255, 0.16);
-    color: #bed0c2;
+    color: #c5d0ed;
     font-size: 0.95rem;
 }
 
@@ -887,7 +866,7 @@ footer{
 .service-section{
     width: 100%;
     min-height: calc(100vh - 69px);
-    background: #f4f7f1;
+    background: #f4f6ff;
 }
 
 .service-fill{
@@ -897,7 +876,7 @@ footer{
     text-align: center;
     justify-content: center;
     align-items: center;
-    background: #173c24;
+    background: #07142f;
 }
 
 .service-fill h2{
@@ -922,16 +901,16 @@ footer{
     gap: 22px;
     min-height: 210px;
     padding: 28px;
-    border: 1px solid #e1e8de;
+    border: 1px solid #e2e8fa;
     border-radius: 12px;
     background: #fff;
-    box-shadow: 0 10px 28px rgba(27, 55, 33, 0.06);
+    box-shadow: 0 10px 28px rgba(20, 41, 97, 0.06);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .service-grid:hover{
     transform: translateY(-4px);
-    box-shadow: 0 16px 34px rgba(27, 55, 33, 0.11);
+    box-shadow: 0 16px 34px rgba(20, 41, 97, 0.11);
 }
 
 .number{
@@ -943,11 +922,11 @@ footer{
     height: 64px;
     display: inline-grid;
     place-items: center;
-    border: 1px solid #4a8d62;
+    border: 1px solid #732dff;
     border-radius: 50%;
-    background: #173c24;
-    box-shadow: 0 8px 18px rgba(23, 60, 36, 0.18);
-    color: #c9f0cf;
+    background: #07142f;
+    box-shadow: 0 8px 18px rgba(13, 37, 91, 0.18);
+    color: #c8d6ff;
     font-size: 1.1rem;
     font-weight: 800;
     letter-spacing: 0.08em;
@@ -958,14 +937,14 @@ footer{
 }
 
 .service-text h3{
-    color: #1d3024;
+    color: #111a35;
     font-size: 1.2rem;
     line-height: 1.35;
 }
 
 .service-text p{
     margin-top: 9px;
-    color: #647168;
+    color: #636f8c;
     font-size: 0.95rem;
     line-height: 1.65;
 }

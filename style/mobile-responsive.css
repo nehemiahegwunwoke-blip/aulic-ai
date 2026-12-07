@@ -12,7 +12,7 @@
         overscroll-behavior-x: contain;
         scroll-snap-type: x mandatory;
         scrollbar-width: thin;
-        scrollbar-color: #4a8d62 #dfe7dc;
+        scrollbar-color: #732dff #e0e7f8;
     }
 
     .about-card {
@@ -45,7 +45,7 @@
         place-items: center;
         align-self: center;
         border-radius: 50%;
-        background: rgba(23, 60, 36, 0.94);
+        background: rgba(7, 20, 47, 0.94);
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
         color: #fff;
         font-size: 1.4rem;
@@ -204,7 +204,7 @@
         align-items: center;
         justify-content: center;
         gap: 5px;
-        border: 1px solid rgba(18, 53, 30, 0.35);
+        border: 1px solid rgba(200, 214, 255, 0.5);
         border-radius: 8px;
         background: transparent;
         cursor: pointer;
@@ -214,7 +214,7 @@
         width: 21px;
         height: 2px;
         border-radius: 2px;
-        background: #12351e;
+        background: #fff;
     }
 
     .site-nav-links {
@@ -228,7 +228,7 @@
         gap: 0;
         padding: 8px 6% 14px;
         background: var(--primary-coor);
-        box-shadow: 0 12px 18px rgba(18, 53, 30, 0.16);
+        box-shadow: 0 12px 18px rgba(14, 32, 89, 0.16);
     }
 
     .site-nav-links.is-open {
