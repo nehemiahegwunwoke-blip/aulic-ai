@@ -61,9 +61,48 @@
         gap: 16px;
         overflow-x: visible;
     }
+
+    .team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
 @media (max-width: 650px) {
+    .team-section {
+        padding: 56px 6%;
+    }
+
+    .team-heading {
+        margin-bottom: 32px;
+        text-align: left;
+    }
+
+    .team-heading > p:last-child {
+        font-size: 1rem;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .team-card {
+        min-height: 0;
+        padding: 24px;
+    }
+
+    .team-card-top {
+        margin-bottom: 18px;
+    }
+
+    .team-cta {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 14px;
+        margin-top: 24px;
+        padding: 22px;
+    }
+
     .services-container {
         gap: 12px;
         padding: 32px 12px 56px;
@@ -214,6 +253,10 @@
 }
 
 @media (max-width: 480px) {
+    .team-section {
+        padding: 44px 5%;
+    }
+
     .back {
         padding: 16px 6%;
     }
