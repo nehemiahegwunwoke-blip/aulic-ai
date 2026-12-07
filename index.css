@@ -412,18 +412,18 @@ nav ul li a:hover::after{
 }
 
 .team-heading h2{
-    color: var(--nursery-color);
+    color: var(--secondary-color);
     font-size: clamp(2.2rem, 4vw, 3.5rem);
     line-height: 1.12;
     letter-spacing: -0.045em;
 }
 
 .team-heading h2 span{
-    color: var(--primary-coor);
+    color: var(--secondary-color);
 }
 
 .team-heading > p:last-child{
-    color: var(--primary-coor);
+    color: var(--secondary-color);
     max-width: 650px;
     margin: 18px auto 0;
     font-size: 1.05rem;
