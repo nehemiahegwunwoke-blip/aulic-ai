@@ -414,8 +414,8 @@ nav ul li a:hover::after{
 .team-section{
     padding: 100px 8%;
     background:
-        radial-gradient(ellipse at 90% 8%, rgba(114, 191, 123, 0.14), transparent 30%),
-        #173c24;
+        radial-gradient(ellipse at 90% 8%, var(--secondary-color), transparent 30%),
+        var(--secondary-coor);
 }
 
 .team-heading{
@@ -426,29 +426,69 @@ nav ul li a:hover::after{
 
 .team-eyebrow{
     margin-bottom: 14px;
-    color: #a9ddb1;
+    color: var(--primary-coor);
     font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.16em;
 }
 
 .team-heading h2{
-    color: #fff;
+    color: var(--nursery-color);
     font-size: clamp(2.2rem, 4vw, 3.5rem);
     line-height: 1.12;
     letter-spacing: -0.045em;
 }
 
 .team-heading h2 span{
-    color: #a9ddb1;
+    color: var(--primary-coor);
 }
 
 .team-heading > p:last-child{
+    color: var(--primary-coor);
     max-width: 650px;
     margin: 18px auto 0;
-    color: #bed0c2;
     font-size: 1.05rem;
     line-height: 1.75;
+}
+
+.team-feature{
+    position: relative;
+    width: min(1120px, 100%);
+    height: 390px;
+    margin: 0 auto 20px;
+    overflow: hidden;
+    border: 1px solid rgba(201, 240, 207, 0.22);
+    border-radius: 14px;
+    background: #102a1b;
+}
+
+.team-feature img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center 48%;
+    filter: saturate(0.86) contrast(1.04);
+}
+
+.team-feature::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(100deg, rgba(12, 42, 25, 0.78) 0%, rgba(12, 42, 25, 0.12) 58%, transparent 100%);
+    pointer-events: none;
+}
+
+.team-feature figcaption{
+    position: absolute;
+    z-index: 1;
+    left: 34px;
+    bottom: 30px;
+    max-width: 320px;
+    color: #fff;
+    font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+    font-weight: 700;
+    line-height: 1.25;
 }
 
 .team-grid{
@@ -464,7 +504,7 @@ nav ul li a:hover::after{
     padding: 30px;
     border: 1px solid rgba(201, 240, 207, 0.2);
     border-radius: 14px;
-    background: rgba(255, 255, 255, 0.055);
+    background: var(--primary-coor);
     transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
@@ -520,7 +560,7 @@ nav ul li a:hover::after{
     gap: 20px;
     border: 1px solid rgba(201, 240, 207, 0.2);
     border-radius: 12px;
-    background: rgba(255, 255, 255, 0.08);
+    background: var(--primary-coor);
 }
 
 .team-cta p{

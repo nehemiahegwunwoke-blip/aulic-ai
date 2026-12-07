@@ -81,6 +81,17 @@
         font-size: 1rem;
     }
 
+    .team-feature {
+        height: 280px;
+        margin-bottom: 14px;
+    }
+
+    .team-feature figcaption {
+        left: 22px;
+        bottom: 22px;
+        max-width: 240px;
+    }
+
     .team-grid {
         grid-template-columns: 1fr;
         gap: 14px;
